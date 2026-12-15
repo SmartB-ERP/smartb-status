@@ -394,6 +394,7 @@ commitMessages:
 
 status-website:
   name: "SmartB status"
-  baseUrl: /smartb-status
+  cname: uptime.smartb.co
+  baseUrl: /
   introTitle: "SmartB system status"
   introMessage: "Checked every 5 minutes from outside SmartB networks (GitHub Actions)."
