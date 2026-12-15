@@ -9,6 +9,7 @@
 
 owner: SmartB-ERP
 repo: smartb-status
+skipDeleteIssues: true
 user-agent: SmartB-ERP
 
 # Repository secrets (Settings -> Secrets and variables -> Actions). Each holds one monitor URL from
