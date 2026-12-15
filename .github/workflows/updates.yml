@@ -48,6 +48,6 @@ jobs:
           ref: ${{ github.head_ref || github.ref_name }}
           token: ${{ steps.app_token.outputs.token || secrets.GH_PAT || github.token }}
       - name: Update code
-        uses: upptime/updates@b040558e532ff5cce1b7c0153620f2902ea67929
+        uses: upptime/updates@master
         env:
           GH_PAT: ${{ steps.app_token.outputs.token || secrets.GH_PAT || github.token }}
