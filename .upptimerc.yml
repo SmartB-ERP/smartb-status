@@ -66,7 +66,7 @@ secrets:
   - NOTIFICATION_EMAIL_SMTP_PASSWORD
 
 sites:
-  - name: "prod3 m01"
+  - name: "Prod3 ERP · Client login 01"
     url: "$URL_M01"
     slug: m01
     method: GET
@@ -74,7 +74,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m02"
+  - name: "Prod3 ERP · Client login 02"
     url: "$URL_M02"
     slug: m02
     method: GET
@@ -82,7 +82,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m03"
+  - name: "Prod3 ERP · Client login 03"
     url: "$URL_M03"
     slug: m03
     method: GET
@@ -90,7 +90,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m04"
+  - name: "Prod3 ERP · Client login 04"
     url: "$URL_M04"
     slug: m04
     method: GET
@@ -98,7 +98,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m05"
+  - name: "Prod3 ERP · Client login 05"
     url: "$URL_M05"
     slug: m05
     method: GET
@@ -106,7 +106,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m06"
+  - name: "Prod3 ERP · Client login 06"
     url: "$URL_M06"
     slug: m06
     method: GET
@@ -114,7 +114,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m07"
+  - name: "Prod3 ERP · Client login 07"
     url: "$URL_M07"
     slug: m07
     method: GET
@@ -122,7 +122,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m08"
+  - name: "Prod3 ERP · Client login 08"
     url: "$URL_M08"
     slug: m08
     method: GET
@@ -130,7 +130,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m09"
+  - name: "Prod3 ERP · Client login 09"
     url: "$URL_M09"
     slug: m09
     method: GET
@@ -138,7 +138,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m10"
+  - name: "Prod3 ERP · Client login 10"
     url: "$URL_M10"
     slug: m10
     method: GET
@@ -146,7 +146,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m11"
+  - name: "Prod3 ERP · Client login 11"
     url: "$URL_M11"
     slug: m11
     method: GET
@@ -154,7 +154,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m12"
+  - name: "Prod3 ERP · Client login 12"
     url: "$URL_M12"
     slug: m12
     method: GET
@@ -162,7 +162,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m13"
+  - name: "Prod3 ERP · Client login 13"
     url: "$URL_M13"
     slug: m13
     method: GET
@@ -170,7 +170,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m14"
+  - name: "Prod3 ERP · Client login 14"
     url: "$URL_M14"
     slug: m14
     method: GET
@@ -178,7 +178,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m15"
+  - name: "Prod3 ERP · API"
     url: "$URL_M15"
     slug: m15
     method: GET
@@ -186,7 +186,7 @@ sites:
     maxRedirects: 0
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod3 m16"
+  - name: "Prod3 ERP · Staging pages (not in SLA)"
     url: "$URL_M16"
     slug: m16
     method: GET
@@ -194,7 +194,7 @@ sites:
     maxRedirects: 0
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod2 m17"
+  - name: "Prod2 ERP · Client login 01"
     url: "$URL_M17"
     slug: m17
     method: GET
@@ -202,7 +202,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod2 m18"
+  - name: "Prod2 ERP · Client login 02"
     url: "$URL_M18"
     slug: m18
     method: GET
@@ -210,7 +210,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "prod2 m19"
+  - name: "Prod2 ERP · API"
     url: "$URL_M19"
     slug: m19
     method: GET
@@ -218,7 +218,7 @@ sites:
     maxRedirects: 0
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m21"
+  - name: "AI Server ERP · Client login 01"
     url: "$URL_M21"
     slug: m21
     method: GET
@@ -226,7 +226,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m22"
+  - name: "AI Server ERP · Client login 02"
     url: "$URL_M22"
     slug: m22
     method: GET
@@ -234,7 +234,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m23"
+  - name: "AI Server ERP · Client login 03"
     url: "$URL_M23"
     slug: m23
     method: GET
@@ -242,7 +242,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m24"
+  - name: "AI Server ERP · Client login 04"
     url: "$URL_M24"
     slug: m24
     method: GET
@@ -250,7 +250,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m25"
+  - name: "AI Server ERP · Client login 05"
     url: "$URL_M25"
     slug: m25
     method: GET
@@ -258,7 +258,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m26"
+  - name: "AI Server ERP · Client login 06"
     url: "$URL_M26"
     slug: m26
     method: GET
@@ -266,7 +266,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m27"
+  - name: "AI Server ERP · Client login 07"
     url: "$URL_M27"
     slug: m27
     method: GET
@@ -274,7 +274,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m28"
+  - name: "AI Server ERP · Client login 08"
     url: "$URL_M28"
     slug: m28
     method: GET
@@ -282,7 +282,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m29"
+  - name: "AI Server ERP · Client login 09"
     url: "$URL_M29"
     slug: m29
     method: GET
@@ -290,7 +290,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m30"
+  - name: "AI Server ERP · Client login 10"
     url: "$URL_M30"
     slug: m30
     method: GET
@@ -298,7 +298,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m31"
+  - name: "AI Server ERP · Client login 11"
     url: "$URL_M31"
     slug: m31
     method: GET
@@ -306,7 +306,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m32"
+  - name: "AI Server ERP · Client login 12"
     url: "$URL_M32"
     slug: m32
     method: GET
@@ -314,7 +314,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m33"
+  - name: "AI Server ERP · Client login 13"
     url: "$URL_M33"
     slug: m33
     method: GET
@@ -322,7 +322,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m34"
+  - name: "AI Server ERP · API"
     url: "$URL_M34"
     slug: m34
     method: GET
@@ -330,7 +330,7 @@ sites:
     maxRedirects: 0
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "ai-server m35"
+  - name: "AI Server ERP · App settings"
     url: "$URL_M35"
     slug: m35
     method: GET
@@ -338,7 +338,7 @@ sites:
     __dangerous__body_down_if_text_missing: "\"base_url\""
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "smartb-os m36"
+  - name: "SmartB OS · Health"
     url: "$URL_M36"
     slug: m36
     method: GET
@@ -346,7 +346,7 @@ sites:
     __dangerous__body_down_if_text_missing: "\"database\":\"ok\""
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "smartb-os m37"
+  - name: "SmartB OS · Signup (not in SLA)"
     url: "$URL_M37"
     slug: m37
     method: GET
@@ -354,7 +354,7 @@ sites:
     __dangerous__body_down_if_text_missing: "SmartB signup"
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "meta m38"
+  - name: "Monitoring · Internal monitor (not in SLA)"
     url: "$URL_M38"
     slug: m38
     method: GET
@@ -362,7 +362,7 @@ sites:
     __dangerous__body_down_if_text_missing: "\"Production Environment\""
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "meta m39"
+  - name: "Monitoring · Kuma (not in SLA)"
     url: "$URL_M39"
     slug: m39
     method: GET
@@ -370,7 +370,7 @@ sites:
     maxRedirects: 0
     maxResponseTime: 15000
     icon: https://github.githubassets.com/favicons/favicon.png
-  - name: "meta m40"
+  - name: "Monitoring · Grafana (not in SLA)"
     url: "$URL_M40"
     slug: m40
     method: GET
@@ -397,4 +397,4 @@ status-website:
   cname: uptime.smartb.co
   baseUrl: /
   introTitle: "SmartB system status"
-  introMessage: "Checked every 5 minutes from outside SmartB networks (GitHub Actions)."
+  introMessage: "Live availability of SmartB's systems, checked every 5 minutes from outside SmartB's networks. Groups: Prod3 ERP, Prod2 ERP, AI Server ERP, SmartB OS, and our own monitoring tools. Items marked 'not in SLA' are internal or staging and are not counted in client uptime. Planned maintenance is announced as an issue before it starts."
