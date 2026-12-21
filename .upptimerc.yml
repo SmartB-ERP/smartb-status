@@ -398,4 +398,4 @@ status-website:
   cname: uptime.smartb.co
   baseUrl: /
   introTitle: "SmartB system status"
-  introMessage: "Live availability of SmartB's systems, checked every 5 minutes from outside SmartB's networks. Groups: Prod3 ERP, Prod2 ERP, AI Server ERP, SmartB OS, and our own monitoring tools. Items marked 'not in SLA' are internal or staging and are not counted in client uptime. Planned maintenance is announced as an issue before it starts."
+  introMessage: "Live availability of SmartB's systems, checked every 5 minutes from outside SmartB's networks. Groups: Prod3 ERP, Prod2 ERP, AI Server ERP, SmartB OS, and our own monitoring tools. Items marked 'not in SLA' are internal or staging and are not counted in client uptime. Planned maintenance is announced as an issue before it starts. Figures on this page count all hours. SmartB's monthly uptime report counts office hours (Mon-Fri 09:00-18:00 MYT), the SLA basis."
